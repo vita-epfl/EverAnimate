@@ -57,7 +57,7 @@ If you find EverAnimate useful for your research or applications, we would great
 >
 > Known issues:
 > - The padding at [`wan_video_animate_adapter.py#L625`](https://github.com/vita-epfl/EverAnimate/blob/db7703c4dc05f66ac79a4425a19e0ec3c3ce2e94/diffsynth/models/wan_video_animate_adapter.py#L625) should correspond to four anchors, while the default Wan-Animate setting uses one anchor.
-> - The current community workflow does not support background masks.
+> - Our method is theoretically not compatible with background masks.
 
 ## 📰 News
 
