@@ -4,14 +4,15 @@
   <h1>Minute-Scale Human Animation via Latent Flow Restoration</h1>
 
   <p>
-    <a href="https://wymancv.github.io/wuyang.github.io/"><strong>Wuyang Li</strong></a> &nbsp;
-    <a href="https://scholar.google.com/citations?user=rpT0Q6AAAAAJ&hl=en"><strong>Yang Gao</strong></a> &nbsp;
+    <a href="https://wymancv.github.io/wuyang.github.io/"><strong>Wuyang Li</strong></a><sup>*,†</sup> &nbsp;
+    <a href="https://yanggao2000.github.io/"><strong>Yang Gao</strong></a><sup>*</sup> &nbsp;
     <a href="https://people.epfl.ch/mariam.hassan?lang=en"><strong>Mariam Hassan</strong></a> &nbsp;
     <a href="https://alan-lanfeng.github.io/"><strong>Lan Feng</strong></a><br>
     <a href="https://scholar.google.com/citations?user=sHKkAToAAAAJ&hl=zh-CN"><strong>Wentao Pan</strong></a> &nbsp;
-    <a href="https://scholar.google.com/citations?user=Y2Oth4MAAAAJ&hl=zh-TW"><strong>Po-Chien Luan</strong></a> &nbsp;
-    <a href="https://people.epfl.ch/alexandre.alahi/?lang=en"><strong>Alexandre Alahi</strong></a><br>
-    <a href="https://www.epfl.ch/labs/vita/"><em>VITA@EPFL</em></a>
+    <a href="https://owen6789.github.io/po-chien-luan/"><strong>Po-Chien Luan</strong></a> &nbsp;
+    <a href="https://people.epfl.ch/alexandre.alahi/?lang=en"><strong>Alexandre Alahi</strong></a><sup>†</sup><br>
+    <a href="https://www.epfl.ch/labs/vita/"><em>VITA@EPFL</em></a><br>
+    <sub><sup>*</sup> Equal contribution &nbsp; <sup>†</sup> Corresponding author</sub>
   </p>
 
   <p>
@@ -61,6 +62,7 @@ If you find EverAnimate useful for your research or applications, we would great
 
 ## 📰 News
 
+- **24 Sep. 2026:** Paper accepted at NeurIPS 2026 !
 - **27 May 2026:** Code released.
 - **14 May 2026:** Paper released.
 
